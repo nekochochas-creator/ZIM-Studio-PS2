@@ -61,6 +61,16 @@ Third-party components remain subject to their respective licenses.
 
 [PSS Studio PS2](https://github.com/nekochochas-creator/PSS-Studio-PS2)
 
+## Capturas / Screenshots
+
+### Vista previa de texturas / Texture preview
+
+Ejemplo real de edición de gráficos ZIM de 4 bpp, con ajuste automático de dimensiones, paleta de 16 colores y soporte de transparencia.
+
+Real example of 4 bpp ZIM texture editing with automatic resizing, 16-color palette and transparency support.
+
+![ZIM Studio PS2](./20261214_140838.jpg)
+
 ## Comunidad / Community
 
 [YouTube - Nekochochas](https://www.youtube.com/@nekochochas)
