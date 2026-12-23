@@ -84,3 +84,8 @@ Special thanks to the PlayStation 2 modding, preservation and translation commun
 ---
 
 **Nekochochas - Created by fans, for fans.**
+
+ZIM STUDIO PS2
+----------------------------------------
+### 🐾 ¿Ya descargaste ZIM Studio? Reclama tu premio
+Entra a [la guía de Nekochochas](https://nekochochas-c8976.web.app/?premio=zim) y recibe el logro **Paquete recibido** con el fondo **El taller**. Si pruebas los tres proyectos del club, ganas **Taller completo** y el fondo animado **Caja sorpresa**.
